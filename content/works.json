@@ -382,6 +382,7 @@
         "圖示設計"
       ],
       "year": "2024",
+      "order": 20,
       "featured": true,
       "cover": "images/uploads/anshanju-wayfinding/anshanju-cover.jpg",
       "description": "為安山居建案設計指標系統，位於苗栗三義是台灣第一個國際慢城的。指標從書法字標中取出** 45° 的頓筆**作為唯一的造形語言，再以山的層次安排樓層色彩：地下室最深，往上漸淺。搭配 36 個細線圖示，讓住戶從地下停車場一路回到家門，都像在同一座山裡移動。",
@@ -506,21 +507,126 @@
       ]
     },
     {
-      "title": "森林步道．導覽地圖",
-      "slug": "forest-trail-map",
-      "client": "某某森林遊樂區",
+      "title": "半畝野村 社區指標系統設計",
+      "slug": "banmuye-wayfinding",
+      "client": "半畝塘建設開發股份有限公司",
       "categories": [
         "指標系統設計",
         "視覺設計"
       ],
-      "year": "2024",
-      "featured": false,
-      "cover": "images/uploads/trail.svg",
-      "description": "手繪步道地圖，標示動植物觀察點與休息站。",
-      "images": [
-        "images/uploads/detail1.svg"
+      "tasks": [
+        "主視覺設計"
       ],
-      "tasks": []
+      "tasksCustom": [
+        "指標系統規劃",
+        "圖示設計",
+        "分區色彩系統",
+        "指標家族設計",
+        "導覽圖設計"
+      ],
+      "year": "2026",
+      "order": 30,
+      "featured": true,
+      "cover": "images/uploads/banmuye-wayfinding/banmuye-wayfinding-cover.jpg",
+      "description": "半畝野村社區指標系統，為新竹寶山的里山生態人文聚落設計。我們依循「**人天之間**」的規劃理念，將 60 個圖示從生活、場所、構築排到理水、理氣、理綠、理生態；再以山居、水居、坂居三種土地色彩區分住宅分區，搭配鏽鐵、泥牆與原木，讓指標像是從土地裡長出來。",
+      "blocks": [
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-01.jpg",
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-02.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "標題",
+          "text": "在人與天之間，安放指標的秩序",
+          "type": "heading"
+        },
+        {
+          "kindName": "文字",
+          "text": "半畝野村的規劃從「人天之間」出發：一端是人文生活，一端是自然生態。我們沿著這條軸線，把指標分為生活、場所、構築、理水、理氣、理綠、理生態七類，讓圖示的排列，對應住戶從家門走向山林的距離。\n\n色彩取自聚落的土地：以深林綠與泥牆米為主，**山居、水居、坂居**各有一色，並標註 Pantone 與 CMYK 色號，讓鏽鐵、陶板與印刷都能準確還原。",
+          "type": "text"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-03.jpg",
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-04.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "標題",
+          "text": "60 個圖示與一套專屬數字",
+          "type": "heading"
+        },
+        {
+          "kindName": "文字",
+          "text": "60 個圖示建構在同一套網格上，以單一線寬、平頭收筆繪製，筆畫交疊處用切口讓開：桌面與身體以 T 字切開，車架穿過輪框時交叉留縫。數字依 10×18 網格重新繪製，搭配 M、W、S 三個分區碼，組成「M-12」「S03-201」這樣**一眼就懂的戶號**。",
+          "type": "text"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-05.jpg",
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-06.jpg",
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-07.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "分隔線",
+          "type": "rule"
+        },
+        {
+          "kindName": "標題",
+          "text": "從產業道路，一路走進聚落",
+          "type": "heading"
+        },
+        {
+          "kindName": "文字",
+          "text": "指標家族共 14 種牌型，從產業道路方向牌、入口地址柱、導覽圖座，到步道定位樁、鏽鐵解說座與室內室名牌。牌體以木紋清水模、鏽鐵、泥牆與原木四種材料構成，呼應聚落的建築與地景。我們也規劃了全區 41 處戶外點位與安裝立面，讓每一面牌都出現在**需要轉彎的地方**。",
+          "type": "text"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-08.jpg",
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-09.jpg",
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-10.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-11.jpg",
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-12.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-13.jpg",
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-14.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        }
+      ]
     },
     {
       "title": "原木家具．企業識別",
