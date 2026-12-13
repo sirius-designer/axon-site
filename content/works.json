@@ -21,64 +21,64 @@
       "description": "本封面以**光驅動創新，科技連結永續**為設計核心，運用億光品牌藍與純淨留白，傳達專業、信賴與前瞻精神。畫面以流動光束串聯智慧車輛、AI、半導體、能源與智慧生活等科技意象，象徵光電技術推動產業創新，開啟高效、低碳的未來；地球與環繞軌跡則呼應全球布局及永續願景。透過光的延伸、數位網絡的連結與向前流動的視覺動勢，展現億光以創新照亮未來、以科技實踐永續的企業承諾。",
       "blocks": [
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/工作區域 6-100.jpg"
           ],
           "columns": "1",
-          "ratio": "原比例"
+          "ratio": "原比例",
+          "type": "images"
         },
         {
-          "type": "heading",
           "kindName": "標題",
           "text": "把三百頁的揭露，變成讀得下去的報告",
-          "width": "全幅"
+          "width": "全幅",
+          "type": "heading"
         },
         {
-          "type": "text",
           "kindName": "文字",
           "text": "透過資訊圖表、流程圖與數據視覺化，將繁複的**文字轉化為清楚易懂的圖像**，讓企業的永續行動與成果更容易被理解。\n從版面編排、閱讀層次到圖表風格，**建立一致的視覺語言**，讓讀者快速找到重點，也讓每一頁都更有條理、更容易閱讀。",
-          "width": "全幅"
+          "width": "全幅",
+          "type": "text"
         },
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/億光ESG-章節跨頁內頁mockup-2.jpg"
           ],
-          "columns": "1"
+          "columns": "1",
+          "type": "images"
         },
         {
-          "type": "rule",
-          "kindName": "分隔線"
+          "kindName": "分隔線",
+          "type": "rule"
         },
         {
-          "type": "split",
           "kindName": "圖文並排",
           "images": [
             "images/uploads/工作區域 2-100-1.jpg"
           ],
           "text": "**資訊圖表系統**\n\n運用色彩分區、圖表與情境插畫，將永續績效、產品應用與管理流程轉化為直覺易懂的視覺資訊，搭配清楚的章節導覽，讓讀者快速掌握重點。",
-          "imageSide": "左"
+          "imageSide": "左",
+          "type": "split"
         },
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/工作區域 1-100-1.jpg"
           ],
           "columns": "1",
-          "ratio": "橫式 3:2"
+          "ratio": "橫式 3:2",
+          "type": "images"
         },
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/工作區域 4-100-3.jpg"
           ],
           "columns": "1",
-          "ratio": "橫式 3:2"
+          "ratio": "橫式 3:2",
+          "type": "images"
         }
       ]
     },
@@ -102,41 +102,40 @@
       "description": "Slimca Here 2 是一款超薄的錢包追蹤卡，我們為它設計 Amazon 的商品主圖與 Premium A+ 頁面。畫面以大標題搭配實景，讓賣點在縮圖大小也能**一眼看懂**；再以錢包、旅行與送禮三個情境，讓消費者想像它在自己生活裡的樣子。",
       "blocks": [
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/amazon-slimca-here2/amazon-slimca-here2-collage-01.jpg",
             "images/uploads/amazon-slimca-here2/amazon-slimca-here2-collage-02.jpg"
           ],
           "columns": "1",
-          "ratio": "原比例"
+          "ratio": "原比例",
+          "type": "images"
         },
         {
-          "type": "heading",
           "kindName": "標題",
-          "text": "Amazon 商品主圖，也能一眼看懂"
+          "text": "Amazon 商品主圖，也能一眼看懂",
+          "type": "heading"
         },
         {
-          "type": "text",
           "kindName": "文字",
-          "text": "商品主圖要在 Amazon 搜尋結果的小縮圖裡吸引目光，所以每張圖只放一個重點：大標題佔據畫面一側，產品與實景留在另一側。功能以圖示、圓環與箭頭呈現，從手持彎折到充電、防水，都用畫面示範，**讓消費者不用讀完文字就能理解**。"
+          "text": "商品主圖要在 Amazon 搜尋結果的小縮圖裡吸引目光，所以每張圖只放一個重點：大標題佔據畫面一側，產品與實景留在另一側。功能以圖示、圓環與箭頭呈現，從手持彎折到充電、防水，都用畫面示範，**讓消費者不用讀完文字就能理解**。",
+          "type": "text"
         },
         {
-          "type": "rule",
-          "kindName": "分隔線"
+          "kindName": "分隔線",
+          "type": "rule"
         },
         {
-          "type": "heading",
           "kindName": "標題",
-          "text": "讓消費者，想像它在生活裡"
+          "text": "讓消費者，想像它在生活裡",
+          "type": "heading"
         },
         {
-          "type": "text",
           "kindName": "文字",
-          "text": "Amazon Premium A+ 頁面延續同一套大標題與實景的版型，依序帶消費者從主視覺、賣點，走進錢包、旅行與送禮三個情境，最後以比較表整理 Here 2 與 AirTag 及其他產品的差異，幫助消費者在 Amazon 上做出選擇。**每個模組只講一件事**，讓整頁讀起來有節奏。"
+          "text": "Amazon Premium A+ 頁面延續同一套大標題與實景的版型，依序帶消費者從主視覺、賣點，走進錢包、旅行與送禮三個情境，最後以比較表整理 Here 2 與 AirTag 及其他產品的差異，幫助消費者在 Amazon 上做出選擇。**每個模組只講一件事**，讓整頁讀起來有節奏。",
+          "type": "text"
         },
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/amazon-slimca-here2/amazon-slimca-here2-09.jpg",
@@ -153,7 +152,8 @@
           ],
           "columns": "1",
           "ratio": "原比例",
-          "gap": "無間距"
+          "gap": "無間距",
+          "type": "images"
         }
       ]
     },
@@ -179,42 +179,41 @@
       "description": "第六屆藝術才能美術班畢業展以**「藝起狂歡」**為主題，將學習成果化為一場熱鬧的藝術派對。\n主視覺以打開的紅色禮物盒為中心，彩帶向外展開，畫筆、調色盤與孩子們的角色穿插其間，搭配藍、橘、綠與深藍的鮮明配色，以及趣味的標準字設計，展現自由奔放的創作活力。這份歡樂與想像也隨著視覺延伸至各項專案應用，串聯四年在美術班的歡慶回憶。",
       "blocks": [
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/sfes-6th-artclass/sfes-6th-01.jpg"
           ],
           "columns": "1",
-          "ratio": "原比例"
+          "ratio": "原比例",
+          "type": "images"
         },
         {
-          "type": "rule",
-          "kindName": "分隔線"
+          "kindName": "分隔線",
+          "type": "rule"
         },
         {
-          "type": "heading",
           "kindName": "標題",
           "text": "翻開畢業畫冊，就像走進一場回憶派對",
-          "width": "全幅"
+          "width": "全幅",
+          "type": "heading"
         },
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/sfes-6th-artclass/sfes-6th-02.jpg"
           ],
           "columns": "1",
           "ratio": "原比例",
-          "caption": "畢業畫冊全彩印刷，方背精裝、封面局部磨砂上光"
+          "caption": "畢業畫冊全彩印刷，方背精裝、封面局部磨砂上光",
+          "type": "images"
         },
         {
-          "type": "text",
           "kindName": "文字",
           "text": "畢業畫冊以「藝起狂歡」主視覺為封面，禮物盒與彩帶從封面延伸到封底與書背，以大面積色塊銜接。**不規則的圓角色塊**承載文字與照片，讓保有輕快的閱讀節奏。",
-          "width": "二分之一"
+          "width": "二分之一",
+          "type": "text"
         },
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/sfes-6th-artclass/sfes-6th-03.jpg",
@@ -222,10 +221,10 @@
             "images/uploads/sfes-6th-artclass/sfes-6th-05.jpg"
           ],
           "columns": "3",
-          "ratio": "橫式 3:2"
+          "ratio": "橫式 3:2",
+          "type": "images"
         },
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/sfes-6th-artclass/sfes-6th-06.jpg",
@@ -233,59 +232,59 @@
           ],
           "columns": "2",
           "ratio": "正方形 1:1",
-          "caption": "畫冊與帆布袋，袋面延續主視覺的標準字與角色"
+          "caption": "畫冊與帆布袋，袋面延續主視覺的標準字與角色",
+          "type": "images"
         },
         {
-          "type": "rule",
-          "kindName": "分隔線"
+          "kindName": "分隔線",
+          "type": "rule"
         },
         {
-          "type": "heading",
           "kindName": "標題",
-          "text": "讓畢業美展，成為一場成果豐碩的派對"
+          "text": "讓畢業美展，成為一場成果豐碩的派對",
+          "type": "heading"
         },
         {
-          "type": "text",
           "kindName": "文字",
           "text": "主視覺以打開的**禮物盒**為起點，彩帶從盒中湧出，畫筆、調色盤與孩子們的角色隨著色塊流動。\n「藝起狂歡」以立體疊影處理，藍白字身搭配橘色與深藍的陰影，在繽紛的背景中依然清楚。",
-          "width": "全幅"
+          "width": "全幅",
+          "type": "text"
         },
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/sfes-6th-artclass/sfes-6th-08.jpg"
           ],
           "columns": "1",
           "ratio": "原比例",
-          "caption": "主視覺延伸至展覽背板"
+          "caption": "主視覺延伸至展覽背板",
+          "type": "images"
         },
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/sfes-6th-artclass/sfes-6th-09.jpg"
           ],
           "columns": "1",
           "ratio": "原比例",
-          "caption": "派對帽造型邀請卡，正面印上展覽主題，背面為展期資訊"
+          "caption": "派對帽造型邀請卡，正面印上展覽主題，背面為展期資訊",
+          "type": "images"
         },
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/sfes-6th-artclass/sfes-6th-10.jpg",
             "images/uploads/sfes-6th-artclass/sfes-6th-11.jpg"
           ],
           "columns": "2",
-          "ratio": "原比例"
+          "ratio": "原比例",
+          "type": "images"
         },
         {
-          "type": "rule",
-          "kindName": "分隔線"
+          "kindName": "分隔線",
+          "type": "rule"
         },
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/sfes-6th-artclass/sfes-6th-12.jpg",
@@ -293,10 +292,10 @@
           ],
           "columns": "2",
           "ratio": "正方形 1:1",
-          "caption": "展場成果實景"
+          "caption": "展場成果實景",
+          "type": "images"
         },
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/sfes-6th-artclass/sfes-6th-14.jpg",
@@ -305,16 +304,17 @@
           ],
           "columns": "3",
           "ratio": "橫式 3:2",
-          "caption": "展場人潮與彩旗客製印刷佈置、師生大合照、畫冊發放"
+          "caption": "展場人潮與彩旗客製印刷佈置、師生大合照、畫冊發放",
+          "type": "images"
         },
         {
-          "type": "split",
           "kindName": "圖文並排",
           "images": [
             "images/uploads/sfes-6th-artclass/sfes-6th-17.jpg"
           ],
           "text": "在一日內完成畢業畫冊裡的作品照、個人照、團體照拍攝，\n用心精細的去背修圖，讓孩子們留下屬於自己的成果回憶紀念。",
-          "imageSide": "左"
+          "imageSide": "左",
+          "type": "split"
         }
       ]
     },
@@ -339,16 +339,15 @@
       "description": "AXON 台灣亞上的品牌識別系統，以**圓形符號與連成一體的字標**為核心，搭配萊姆綠、灰、黑、白四個色彩，並延伸出**點與膠囊**組成的輔助圖形，讓品牌從名片到活動主視覺，都保有一致而明快的辨識度。",
       "blocks": [
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/axon-cis/axon-logo-intro-morph.webp"
           ],
           "columns": "1",
-          "ratio": "橫式 3:2"
+          "ratio": "橫式 3:2",
+          "type": "images"
         },
         {
-          "type": "images",
           "kindName": "圖片",
           "images": [
             "images/uploads/axon-cis/axon-cis-01-v2.png",
@@ -362,22 +361,147 @@
           ],
           "columns": "1",
           "ratio": "原比例",
-          "gap": "無間距"
+          "gap": "無間距",
+          "type": "images"
         }
       ]
     },
     {
-      "title": "2025 秋日市集．主視覺",
-      "slug": "autumn-market",
-      "client": "某某文化基金會",
+      "title": "安山居 指標系統設計",
+      "slug": "anshanju-wayfinding",
+      "client": "擎安建設股份有限公司",
       "categories": [
-        "視覺設計",
-        "動態設計"
+        "指標系統設計"
       ],
-      "year": "2025",
+      "tasks": [
+        "主視覺設計",
+        "LOGO設計"
+      ],
+      "tasksCustom": [
+        "指標系統規劃",
+        "圖示設計",
+        "樓層色彩系統",
+        "指標家族設計"
+      ],
+      "year": "2024",
       "featured": true,
-      "cover": "images/uploads/market.svg",
-      "description": "主視覺海報與旗幟、攤位指引等延伸物。",
+      "cover": "images/uploads/anshanju-wayfinding/anshanju-cover.jpg",
+      "description": "安山居指標系統，為位於苗栗三義、台灣第一個國際慢城的住宅建案設計。指標從書法字標中取出 45° 的**頓筆**作為唯一的造形語言，再以山的層次安排樓層色彩：地下最深，往上漸淺。搭配 36 個細線圖示，讓住戶從地下停車場一路回到家門，都像在同一座山裡移動。",
+      "blocks": [
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/anshanju-wayfinding/anshanju-01.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "標題",
+          "text": "從一個頓筆，長出整套指標",
+          "type": "heading"
+        },
+        {
+          "kindName": "文字",
+          "text": "我們從「安山居」書法字標的「山」字出發，把三道豎筆簡化為等寬單線，只在收尾保留一個 45° 的頓筆。這個頓筆延伸到圖示、樓層數字與牌面切角，成為整套指標唯一的**造形語言**。\n\n色彩取自山的層次：B2 深山、B1 山林、1F 山門、2F 以上山嵐。住戶不必讀字，也能從牆面的顏色知道自己在山的哪一層。",
+          "type": "text"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/anshanju-wayfinding/anshanju-02.jpg",
+            "images/uploads/anshanju-wayfinding/anshanju-03.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "標題",
+          "text": "36 個圖示與一套專屬數字",
+          "type": "heading"
+        },
+        {
+          "kindName": "文字",
+          "text": "36 個圖示建構在 48×48 的網格上，以單一線寬繪製，開放筆畫一律以 45° 頓筆收尾。樓層數字不套用現成字型，依同一套網格重新繪製，讓 B2 到 R 的每個數字，都和圖示說**同一種語言**。禁止類圖示以印紅標示，是全系統唯一使用紅色的地方。",
+          "type": "text"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/anshanju-wayfinding/anshanju-04.jpg",
+            "images/uploads/anshanju-wayfinding/anshanju-05.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/anshanju-wayfinding/anshanju-06.jpg",
+            "images/uploads/anshanju-wayfinding/anshanju-07.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "分隔線",
+          "type": "rule"
+        },
+        {
+          "kindName": "標題",
+          "text": "從停車場到家門，一路同一座山",
+          "type": "heading"
+        },
+        {
+          "kindName": "文字",
+          "text": "指標家族涵蓋門牌、信箱、管理服務中心、電梯廳樓層牌、戶號門牌、柱面樓層識別、車道限高與設施室名牌。所有牌面右下角都有 45° 切角，延續頓筆；底色依所在樓層的山色決定。我們也規劃了 1F 與 B1 的配置點與安裝立面，讓每一面牌都出現在**住戶需要的位置**。",
+          "type": "text"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/anshanju-wayfinding/anshanju-08.jpg",
+            "images/uploads/anshanju-wayfinding/anshanju-09.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/anshanju-wayfinding/anshanju-10.jpg",
+            "images/uploads/anshanju-wayfinding/anshanju-11.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "標題",
+          "text": "回家的路上，看見山的層次",
+          "type": "heading"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/anshanju-wayfinding/anshanju-12.jpg",
+            "images/uploads/anshanju-wayfinding/anshanju-13.jpg",
+            "images/uploads/anshanju-wayfinding/anshanju-14.jpg",
+            "images/uploads/anshanju-wayfinding/anshanju-15.jpg",
+            "images/uploads/anshanju-wayfinding/anshanju-16.jpg",
+            "images/uploads/anshanju-wayfinding/anshanju-17.jpg"
+          ],
+          "columns": "2",
+          "ratio": "橫式 3:2",
+          "caption": "情境模擬示意：管理服務中心、5F 電梯廳樓層牌、信箱區、戶號門牌、B1 停車場柱面識別、樓梯側掛突出牌。",
+          "type": "images"
+        }
+      ],
       "images": [
         "images/uploads/detail2.svg"
       ]
@@ -396,7 +520,8 @@
       "description": "手繪步道地圖，標示動植物觀察點與休息站。",
       "images": [
         "images/uploads/detail1.svg"
-      ]
+      ],
+      "tasks": []
     },
     {
       "title": "原木家具．企業識別",
@@ -412,7 +537,8 @@
       "description": "名片、型錄封面與門市招牌的整體識別系統。",
       "images": [
         "images/uploads/detail2.svg"
-      ]
+      ],
+      "tasks": []
     }
   ]
 }
