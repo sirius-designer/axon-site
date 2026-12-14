@@ -639,6 +639,119 @@
         }
       ],
       "tasks": []
+    },
+    {
+      "title": "半畝野村 展覽設計",
+      "slug": "bmt-ecoville-exhibit",
+      "client": "半畝塘環境整合股份有限公司",
+      "categories": [
+        "視覺設計",
+        "品牌設計"
+      ],
+      "tasks": [
+        "資訊圖表設計",
+        "內頁編排",
+        "印刷監製"
+      ],
+      "tasksCustom": [
+        "展覽設計"
+      ],
+      "year": "2024",
+      "featured": false,
+      "cover": "images/uploads/bmt-ecoville-exhibit/bmt-ecoville-exhibit-cover.jpg",
+      "description": "半畝野村展覽設計，是我們為半畝塘打造的品牌展間，以**手繪線條與資訊圖表**，將建築哲學、里山聚落的願景與一路走來的實踐歷程，轉化為可以走讀的空間敘事。黑白線稿與紅磚、清水模相互映襯，讓理念保有手的溫度；手繪牆、展板、循環圖與年表層層展開，帶領參觀者從「為什麼」走到「怎麼做」。",
+      "blocks": [
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/bmt-ecoville-exhibit/bmt-ecoville-exhibit-01.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "標題",
+          "text": "讓一座聚落的思考，成為可以走讀的空間",
+          "type": "heading"
+        },
+        {
+          "kindName": "文字",
+          "text": "展間從一個問題開始：為什麼是半畝野村？我們依「為什麼、怎麼做、做過什麼」安排動線，讓手繪牆、展板、循環圖與年表依序展開，搭配地形模型，讓參觀者在走動之間，逐步理解一座聚落背後的思考。",
+          "type": "text"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/bmt-ecoville-exhibit/bmt-ecoville-exhibit-02.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "文字",
+          "text": "第一面牆以黑色手繪線條，從「大時代」的轉變談起，串連「生生」的理念、三個可持續與建築哲學，再延伸成一幅幅實踐場景的速寫。**保留手繪的筆觸**，讓抽象的思考像草圖一樣被攤開，也與紅磚牆的質地相互呼應。",
+          "type": "text"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/bmt-ecoville-exhibit/bmt-ecoville-exhibit-03.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "標題",
+          "text": "從守護一條溪的水頭開始",
+          "type": "heading"
+        },
+        {
+          "kindName": "文字",
+          "text": "展板延續手繪語彙，以橫向長卷鋪陳敘事：從守護水源出發，談到台灣里山聚落的創生，再展開半畝野村的聚落生活想望。中央的鳥瞰圖標註各區的生活場景，下方斜檯補充人與土地的關係，讓**資訊有主有次**，遠看能讀懂脈絡，近看能讀到細節。",
+          "type": "text"
+        },
+        {
+          "kindName": "圖文並排",
+          "images": [
+            "images/uploads/bmt-ecoville-exhibit/bmt-ecoville-exhibit-04.jpg"
+          ],
+          "text": "**生生環路**\n\n將聚落從初心意圖、選址、價值定位，到社區經營與反饋優化的十個階段，整理成 0 到 9 的循環圖。白色文字直接印在清水模牆上，讓開發歷程呈現為持續循環、不斷修正的過程。",
+          "imageSide": "左",
+          "type": "split"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/bmt-ecoville-exhibit/bmt-ecoville-exhibit-05.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "文字",
+          "text": "「重返自然之路」年表牆以四個時期，整理半畝塘自 1997 年起的建築實踐，到 2030 年的願景，每段搭配代表作品照片與簡短說明。下方檯面陳列歷年出版品與報導，讓年表上的作品，能在書頁中被進一步翻閱。",
+          "type": "text"
+        },
+        {
+          "kindName": "分隔線",
+          "type": "rule"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
+            "images/uploads/bmt-ecoville-exhibit/bmt-ecoville-exhibit-06.jpg",
+            "images/uploads/bmt-ecoville-exhibit/bmt-ecoville-exhibit-07.jpg"
+          ],
+          "columns": "2",
+          "ratio": "原比例",
+          "caption": "聚落地形模型、單棟住宅模型",
+          "type": "images"
+        }
+      ]
     }
   ]
 }
