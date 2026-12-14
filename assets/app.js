@@ -196,7 +196,7 @@ function work(site, works) {
             <dt>類別</dt><dd>${catsOf(w).map(c => `<a href="works?c=${encodeURIComponent(c)}">${catLabel(c)}</a>`).join("<br>")}</dd>
             ${tasksOf(w).length ? `<dt>設計項目</dt><dd>${tasksOf(w).map(esc).join("、")}</dd>` : ""}
             ${w.year ? `<dt>年份</dt><dd>${esc(w.year)}</dd>` : ""}
-            ${w.award ? `<dt>獲獎</dt><dd>${esc(w.award)}</dd>` : ""}
+            ${w.award ? `<dt>${w.awardLabel === "作品備註" ? "作品備註" : "獲獎"}</dt><dd>${esc(w.award)}</dd>` : ""}
           </dl>
         </div>
         <div class="work-desc">${paras(w.description)}</div>
