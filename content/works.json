@@ -533,8 +533,7 @@
         {
           "kindName": "圖片",
           "images": [
-            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-01.jpg",
-            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-02.jpg"
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-01.jpg"
           ],
           "columns": "1",
           "ratio": "原比例",
@@ -553,8 +552,8 @@
         {
           "kindName": "圖片",
           "images": [
-            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-03.jpg",
-            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-04.jpg"
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-02.jpg",
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-03.jpg"
           ],
           "columns": "1",
           "ratio": "原比例",
@@ -573,9 +572,9 @@
         {
           "kindName": "圖片",
           "images": [
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-04.jpg",
             "images/uploads/banmuye-wayfinding/banmuye-wayfinding-05.jpg",
-            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-06.jpg",
-            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-07.jpg"
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-06.jpg"
           ],
           "columns": "1",
           "ratio": "原比例",
@@ -598,9 +597,9 @@
         {
           "kindName": "圖片",
           "images": [
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-07.jpg",
             "images/uploads/banmuye-wayfinding/banmuye-wayfinding-08.jpg",
-            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-09.jpg",
-            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-10.jpg"
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-09.jpg"
           ],
           "columns": "1",
           "ratio": "原比例",
@@ -609,8 +608,8 @@
         {
           "kindName": "圖片",
           "images": [
-            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-11.jpg",
-            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-12.jpg"
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-10.jpg",
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-11.jpg"
           ],
           "columns": "1",
           "ratio": "原比例",
@@ -619,11 +618,26 @@
         {
           "kindName": "圖片",
           "images": [
-            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-13.jpg",
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-12.jpg",
+            "images/uploads/banmuye-wayfinding/banmuye-wayfinding-13.jpg"
+          ],
+          "columns": "1",
+          "ratio": "原比例",
+          "type": "images"
+        },
+        {
+          "kindName": "標題",
+          "text": "放回基地，看見指標的尺度與材質",
+          "type": "heading"
+        },
+        {
+          "kindName": "圖片",
+          "images": [
             "images/uploads/banmuye-wayfinding/banmuye-wayfinding-14.jpg"
           ],
           "columns": "1",
           "ratio": "原比例",
+          "caption": "以基地實景照片模擬設置效果，非施工完成照。",
           "type": "images"
         }
       ]
