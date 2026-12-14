@@ -522,6 +522,7 @@
       "year": "2026",
       "order": 30,
       "award": "此案為提案階段",
+      "awardLabel": "作品備註",
       "featured": true,
       "cover": "images/uploads/banmuye-wayfinding/banmuye-wayfinding-cover.jpg",
       "description": "半畝野村社區指標系統，為新竹寶山的里山生態人文聚落設計。我們依循「**人天之間**」的規劃理念，將 圖示從生活、場所、構築排到理水、理氣、理綠、理生態；再以山居、水居、坂居三種土地色彩區分住宅分區，搭配鏽鐵、泥牆與原木，讓指標像是從土地裡長出來。",
