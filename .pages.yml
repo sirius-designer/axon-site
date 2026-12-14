@@ -37,6 +37,7 @@ content:
           - { name: year, label: 年份, type: string }
           - { name: order, label: 排序（數字，越小越前面；不填＝依年份自動排；建議用 10、20、30 隔開填）, type: number }
           - { name: award, label: 獲獎／備註（選填，例如 TCSA 2024企業永續獎-白金級）, type: string }
+          - { name: awardLabel, label: 作品內頁這一列的標題（不選＝獲獎）, type: select, options: { values: [獲獎, 作品備註] } }
           - { name: featured, label: 顯示在首頁, type: boolean }
           - { name: homeOrder, label: 首頁排序（只對「顯示在首頁」有效；數字越小越前面；不填＝依作品牆順序）, type: number }
           - { name: cover, label: 封面圖, type: image }
